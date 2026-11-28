@@ -393,6 +393,13 @@ h2 {
   margin-top: 26px;
 }
 
+/* Línia de separació entre l'índex i el primer apartat */
+.taula-apartats + .apartat {
+    border-top: 1px solid var(--color-vora);
+    padding-top: 26px;
+    margin-top: 26px;
+}
+
 /* Línia separadora entre apartats, excepte el primer */
 .apartat + .apartat {
   border-top: 1px solid var(--color-vora);
