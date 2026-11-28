@@ -391,6 +391,15 @@ h2 {
   scroll-margin-top: 20px;
   padding-top: 26px;
   margin-top: 26px;
+}
+
+/* Línia entre l'índex i el primer apartat */
+.apartat:first-of-type {
+  border-top: 1px solid var(--color-vora);
+}
+
+/* Línies entre els altres apartats */
+.apartat + .apartat {
   border-top: 1px solid var(--color-vora);
 }
 
