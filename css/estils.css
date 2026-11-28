@@ -351,31 +351,38 @@ h2 {
 
 /* ---------- Taula d'apartats ---------- */
 
-.apartat {
-  scroll-margin-top: 20px;
-  padding-top: 26px;
-  margin-top: 26px;
+.taula-apartats {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6px 0 8px;
 }
 
-/* Línia separadora entre apartats, excepte el primer */
-.apartat + .apartat {
-  border-top: 1px solid var(--color-vora);
+.taula-apartats th,
+.taula-apartats td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-vora);
 }
 
-.apartat h2 {
-  margin-top: 0;
+.taula-apartats th {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text2);
 }
 
-.apartat ul {
-  padding-left: 22px;
+.taula-apartats td:first-child,
+.taula-apartats th:first-child {
+  width: 46px;
+  color: var(--color-text2);
 }
 
-.apartat li {
-  margin: 4px 0;
+.taula-apartats tr:hover td {
+  background: var(--color-fons);
 }
 
-.tornar-index {
-  font-size: 0.85rem;
+.taula-apartats a {
+  font-weight: 800;
 }
 
 /* ---------- Contingut d'un apartat ---------- */
@@ -386,12 +393,7 @@ h2 {
   margin-top: 26px;
 }
 
-/* Línia entre l'índex i el primer apartat */
-.apartat:first-of-type {
-  border-top: 1px solid var(--color-vora);
-}
-
-/* Línies entre els altres apartats */
+/* Línia separadora entre apartats, excepte el primer */
 .apartat + .apartat {
   border-top: 1px solid var(--color-vora);
 }
