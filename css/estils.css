@@ -351,38 +351,31 @@ h2 {
 
 /* ---------- Taula d'apartats ---------- */
 
-.taula-apartats {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 6px 0 8px;
+.apartat {
+  scroll-margin-top: 20px;
+  padding-top: 26px;
+  margin-top: 26px;
 }
 
-.taula-apartats th,
-.taula-apartats td {
-  text-align: left;
-  padding: 10px 12px;
-  border-bottom: 1px solid var(--color-vora);
+/* Línia separadora entre apartats, excepte el primer */
+.apartat + .apartat {
+  border-top: 1px solid var(--color-vora);
 }
 
-.taula-apartats th {
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-text2);
+.apartat h2 {
+  margin-top: 0;
 }
 
-.taula-apartats td:first-child,
-.taula-apartats th:first-child {
-  width: 46px;
-  color: var(--color-text2);
+.apartat ul {
+  padding-left: 22px;
 }
 
-.taula-apartats tr:hover td {
-  background: var(--color-fons);
+.apartat li {
+  margin: 4px 0;
 }
 
-.taula-apartats a {
-  font-weight: 800;
+.tornar-index {
+  font-size: 0.85rem;
 }
 
 /* ---------- Contingut d'un apartat ---------- */
